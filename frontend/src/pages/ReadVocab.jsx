@@ -218,13 +218,13 @@ export default function ReadVocab({
           <table className="vocab-table" style={isMobile ? mobileTable : table}>
             <thead>
               <tr>
-                <th style={isMobile ? { ...mobileTh, width: "6%" } : th}>SN</th>
-                <th style={isMobile ? { ...mobileTh, width: "19%" } : th}>Phrase / Meaning</th>
-                <th style={isMobile ? { ...mobileTh, width: "12%" } : th}>One Word</th>
-                <th style={isMobile ? { ...mobileTh, width: "12%" } : th}>Hindi</th>
-                <th style={isMobile ? { ...mobileTh, width: "11%" } : th}>Exam Count</th>
-                <th style={isMobile ? { ...mobileTh, width: "22%" } : th}>Example Sentence</th>
-                <th style={isMobile ? { ...mobileTh, width: "18%" } : th}>Synonyms</th>
+                <th style={isMobile ? { ...mobileTh, width: "6%" } : { ...th, width: "6%" }}>SN</th>
+                <th style={isMobile ? { ...mobileTh, width: "19%" } : { ...th, width: "19%" }}>Phrase / Meaning</th>
+                <th style={isMobile ? { ...mobileTh, width: "12%" } : { ...th, width: "12%" }}>One Word</th>
+                <th style={isMobile ? { ...mobileTh, width: "12%" } : { ...th, width: "12%" }}>Hindi</th>
+                <th style={isMobile ? { ...mobileTh, width: "11%" } : { ...th, width: "11%" }}>Exam Count</th>
+                <th style={isMobile ? { ...mobileTh, width: "22%" } : { ...th, width: "22%" }}>Example Sentence</th>
+                <th style={isMobile ? { ...mobileTh, width: "18%" } : { ...th, width: "18%" }}>Synonyms</th>
               </tr>
             </thead>
 
@@ -367,6 +367,7 @@ const heading = {
 const table = {
   width: "100%",
   borderCollapse: "collapse",
+  tableLayout: "fixed",
   fontSize: "14px",
 };
 
