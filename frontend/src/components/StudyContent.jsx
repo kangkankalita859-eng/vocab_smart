@@ -101,12 +101,6 @@ function TopicAccordion({ topic }) {
           </span>
         </button>
       </h2>
-      <section className="study-quick-notes" aria-label={`${topic.title} quick notes`}>
-        <h3>Quick notes</h3>
-        <ul>
-          {topic.quickNotes.map((note) => <li key={note}>{note}</li>)}
-        </ul>
-      </section>
       <div
         className="study-topic-accordion-content"
         id={`${topic.id}-notes`}
@@ -143,15 +137,114 @@ function TopicAccordion({ topic }) {
   );
 }
 
+function ReferenceNote({ note, topicId }) {
+  const [isExpanded, setIsExpanded] = useState(false);
+  const detailsId = `${topicId}-${note.id}-details`;
+
+  return (
+    <article className="study-reference-note">
+      <h3 className="study-reference-note-heading">
+        <button
+          className="study-reference-note-trigger"
+          type="button"
+          aria-expanded={isExpanded}
+          aria-controls={detailsId}
+          onClick={() => setIsExpanded((expanded) => !expanded)}
+        >
+          <span>{note.quickNote}</span>
+          <span className="study-reference-note-action" aria-hidden="true">
+            {isExpanded ? "Hide details −" : "Show details +"}
+          </span>
+        </button>
+      </h3>
+      <div className="study-reference-note-content" id={detailsId} hidden={!isExpanded}>
+        {note.blocks.map((block, index) => (
+          <ContentBlock key={`${note.id}-${block.type}-${index}`} block={block} />
+        ))}
+      </div>
+    </article>
+  );
+}
+
+function ReferenceNoteGroup({ topic }) {
+  const [document, setDocument] = useState(null);
+  const [isLoading, setIsLoading] = useState(true);
+  const [loadError, setLoadError] = useState("");
+  const [retryCount, setRetryCount] = useState(0);
+
+  useEffect(() => {
+    const controller = new AbortController();
+    let isActive = true;
+    setIsLoading(true);
+    setLoadError("");
+
+    fetch(`/data/general-studies/constitution/topics/${topic.contentIds[0]}.json`, {
+      signal: controller.signal
+    })
+      .then((response) => {
+        if (!response.ok) throw new Error(`Unable to load ${topic.contentIds[0]}`);
+        return response.json();
+      })
+      .then((loadedDocument) => {
+        if (isActive) setDocument(loadedDocument);
+      })
+      .catch((error) => {
+        if (isActive && error.name !== "AbortError") {
+          setLoadError("Could not load these notes. Please try again.");
+        }
+      })
+      .finally(() => {
+        if (isActive) setIsLoading(false);
+      });
+
+    return () => {
+      isActive = false;
+      controller.abort();
+    };
+  }, [retryCount, topic.contentIds]);
+
+  return (
+    <section className="study-reference-group" aria-labelledby={`${topic.id}-heading`}>
+      <h2 className="study-reference-group-heading" id={`${topic.id}-heading`}>{topic.title}</h2>
+      <p className="study-reference-group-intro">Select a red-box topic to open its detailed notes.</p>
+      {isLoading && <p>Loading notes…</p>}
+      {loadError && (
+        <div className="study-content-warning" role="alert">
+          <p>{loadError}</p>
+          <button
+            className="study-retry-button"
+            type="button"
+            onClick={() => {
+              setDocument(null);
+              setRetryCount((count) => count + 1);
+            }}
+          >
+            Retry
+          </button>
+        </div>
+      )}
+      {document && (
+        <div className="study-reference-note-list">
+          {document.sections.map((note) => (
+            <ReferenceNote key={note.id} note={note} topicId={topic.id} />
+          ))}
+        </div>
+      )}
+    </section>
+  );
+}
+
 export default function StudyContent({ onBack }) {
   return (
     <section className="study-content-page">
       <button className="study-back-button" onClick={onBack}>← General Studies subjects</button>
       <p className="study-breadcrumb">General Studies <span>›</span> Constitution of India</p>
       <h1>Constitution of India</h1>
-      <p className="study-topic-intro">Quick notes are shown for revision. Open a topic to read its detailed notes.</p>
+      <p className="study-topic-intro">Open a topic to view its notes.</p>
       <div className="study-topic-list">
-        {constitutionTopics.map((topic) => <TopicAccordion key={topic.id} topic={topic} />)}
+        {constitutionTopics.map((topic) => topic.layout === "reference-boxes"
+          ? <ReferenceNoteGroup key={topic.id} topic={topic} />
+          : <TopicAccordion key={topic.id} topic={topic} />)}
       </div>
     </section>
   );

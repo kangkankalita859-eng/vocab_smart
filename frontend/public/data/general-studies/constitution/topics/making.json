@@ -1,41 +1,340 @@
 {
-  "title": "Making of the Constitution",
-  "blocks": [
+  "title": "Making of Indian Constitution",
+  "sections": [
     {
-      "type": "paragraph",
-      "text": "The Constitution was framed by the Constituent Assembly. Use this timeline to connect the demand for self-rule to the Assembly's work, adoption of the Constitution, and its commencement."
-    },
-    { "type": "heading", "text": "Timeline of constitution-making" },
-    {
-      "type": "table",
-      "columns": ["Date", "Event", "Remember"],
-      "rows": [
-        ["1922", "Mahatma Gandhi spoke of Swaraj (self-rule).", "Early expression of the demand for Indians to shape their own future."],
-        ["1934", "M. N. Roy first proposed the idea of a Constituent Assembly.", "The proposal for a constitution-making body."],
-        ["1935", "The Indian National Congress formally demanded a Constituent Assembly.", "The demand became an official Congress position."],
-        ["1938", "Jawaharlal Nehru called for a Constituent Assembly elected by adult franchise and free from outside interference.", "People's representatives should frame the Constitution."],
-        ["1940", "The August Offer accepted, in principle, that Indians would frame their Constitution.", "A British wartime proposal."],
-        ["1942", "The Cripps Mission proposed a constitution-making body after the war; its proposals were not accepted.", "A failed proposal during the Second World War."],
-        ["1946", "The Cabinet Mission Plan led to the formation of the Constituent Assembly.", "The Assembly first met on 9 December 1946."],
-        ["13 December 1946", "Jawaharlal Nehru introduced the Objectives Resolution.", "It was adopted on 22 January 1947."],
-        ["29 August 1947", "The Drafting Committee was appointed, chaired by Dr. B. R. Ambedkar.", "It prepared the draft Constitution."],
-        ["26 November 1949", "The Constituent Assembly adopted the Constitution.", "Adoption date; it did not come into force on this day."],
-        ["24 January 1950", "Members of the Constituent Assembly signed the Constitution.", "284 members signed it."],
-        ["26 January 1950", "The Constitution came into force and India became a republic.", "Commencement date; celebrated as Republic Day."]
+      "id": "swaraj-1922",
+      "quickNote": "Gandhi Ji's statement about Swaraj (1922)",
+      "blocks": [
+        { "type": "paragraph", "text": "“Swaraj” will not be a free gift from the British Parliament. It will be a declaration of India's full self-expression through an Act of Parliament." }
       ]
     },
     {
-      "type": "callout",
-      "title": "Important correction",
-      "text": "The original Constitution had 395 Articles, 22 Parts, and 8 Schedules—not 15 Articles. The Constitution was adopted on 26 November 1949 and came into force on 26 January 1950."
+      "id": "manabendra-nath-roy-1934",
+      "quickNote": "Manabendra Nath Roy (1934)",
+      "blocks": [
+        { "type": "paragraph", "text": "M. N. Roy first proposed the idea of a Constituent Assembly for India. The British did not listen." },
+        { "type": "heading", "text": "Before this: Three Round Table Conferences" },
+        { "type": "list", "items": ["First conference: 1930–1931.", "Second conference: September–December 1931.", "Third conference: November–December 1932.", "Dr. B. R. Ambedkar and Sir Tej Bahadur Sapru attended all three Round Table Conferences held in London."] }
+      ]
     },
     {
-      "type": "heading",
-      "text": "Time taken"
+      "id": "inc-demand-1935",
+      "quickNote": "Indian National Congress (INC) (1935)",
+      "blocks": [
+        { "type": "paragraph", "text": "The Indian National Congress officially demanded a Constituent Assembly." }
+      ]
     },
     {
-      "type": "paragraph",
-      "text": "The Constituent Assembly took 2 years, 11 months, and 18 days to frame the Constitution."
+      "id": "nehru-demand-1938",
+      "quickNote": "Jawaharlal Nehru (1938)",
+      "blocks": [
+        { "type": "paragraph", "text": "Jawaharlal Nehru demanded a Constituent Assembly." },
+        { "type": "list", "items": ["Members would be elected by adult franchise (people aged 18 and above).", "The Assembly would work without interference."] }
+      ]
+    },
+    {
+      "id": "august-offer-1940",
+      "quickNote": "The August Offer (1940)",
+      "blocks": [
+        { "type": "paragraph", "text": "Viceroy Linlithgow was described in the notes as “the most inhuman.” The British Government pushed India into the Second World War without the consent of Indians. India demanded complete independence from colonial rule. The British response was called the August Offer because Britain needed support in the Second World War." }
+      ]
+    },
+    {
+      "id": "right-to-write-constitution",
+      "quickNote": "The British Government recognized Indians' right to write their own Constitution",
+      "blocks": [
+        { "type": "paragraph", "text": "The notes mark the August Offer as the first time the British Government recognized the right of Indians to write their own Constitution." }
+      ]
+    },
+    {
+      "id": "august-offer-proposals",
+      "quickNote": "What the British offered in 1940",
+      "blocks": [
+        { "type": "list", "items": ["Dominion status.", "The Viceroy's Council would be extended, allowing more Indians to participate.", "Defence, finance, and home affairs, as well as the Republic of India services, would be controlled by Indians.", "Complete independence was refused."] },
+        { "type": "paragraph", "text": "The Indian National Congress rejected the offer. Jawaharlal Nehru said the concept of Dominion Status was “as dead as a door nail.”" }
+      ]
+    },
+    {
+      "id": "japan-wwii-1942",
+      "quickNote": "Japan's Status in the Second World War (1942)",
+      "blocks": [
+        { "type": "paragraph", "text": "The map in the notes marks areas under the control of the Japanese Army and shows the threat approaching India, including the Afghanistan side." },
+        { "type": "paragraph", "text": "The British knew that without the support of Indians, the Second World War could not be won." }
+      ]
+    },
+    {
+      "id": "cripps-mission-1942",
+      "quickNote": "Cripps Mission (1942)",
+      "blocks": [
+        { "type": "paragraph", "text": "The mission was headed by Stafford Cripps. Its proposals were not guaranteed." },
+        { "type": "list", "items": ["It accepted the offer of an elected Constituent Assembly made by the Indian people and demanded by Jawaharlal Nehru in 1938.", "It proposed Dominion Status, with equal partnership in the British Commonwealth of Nations.", "Positive point: India could have Dominion Status.", "Negative point: the Defence sector would remain under the British Government.", "Negative point: the right to secede meant a State could disintegrate from India if it wanted."] }
+      ]
+    },
+    {
+      "id": "post-dated-cheque",
+      "quickNote": "Gandhi said: “A post-dated cheque”",
+      "blocks": [
+        { "type": "paragraph", "text": "Indians, including the Indian National Congress and the Muslim League, rejected the Cripps Mission proposals. Gandhi described them as “a post-dated cheque.”" }
+      ]
+    },
+    {
+      "id": "cabinet-mission-members",
+      "quickNote": "Cabinet Mission (1946)",
+      "blocks": [
+        { "type": "paragraph", "text": "Three members were sent from the British Cabinet:" },
+        { "type": "list", "items": ["Pethick-Lawrence — Secretary of State for India.", "Stafford Cripps — President of the Board of Trade.", "A. V. Alexander — First Lord of the Admiralty."] },
+        { "type": "paragraph", "text": "The notes also mention Gandhi's picture with Lord Pethick-Lawrence and the cropped picture used on currency." }
+      ]
+    },
+    {
+      "id": "cabinet-mission-objectives",
+      "quickNote": "Cabinet Mission initiated the making of the Indian Constitution",
+      "blocks": [
+        { "type": "heading", "text": "Major objectives" },
+        { "type": "list", "items": ["To formulate a Constituent Assembly.", "To form an interim government before the election and continue until independence. The interim government ran from 2 September 1946 to 15 August 1947."] }
+      ]
+    },
+    {
+      "id": "assembly-election-1946",
+      "quickNote": "1946 Constituent Assembly election",
+      "blocks": [
+        { "type": "paragraph", "text": "The map shades States according to the largest party. Its legend identifies the Indian National Congress, the All India Muslim League, princely States that did not participate, and areas where no election was held." },
+        { "type": "list", "items": ["Punjab States.", "Sikkim.", "Kolhapur and Deccan States, and Goa.", "Hyderabad.", "Mysore and Madras States.", "Khasi States (Meghalaya), Tripura, and Manipur."] }
+      ]
+    },
+    {
+      "id": "assembly-seats",
+      "quickNote": "Total 296 + 93 = 389 seats",
+      "blocks": [
+        { "type": "list", "items": ["296 seats came from British provinces; 93 seats came from princely States.", "The total of 389 seats was distributed population-wise.", "Members from British provinces were elected, but not directly; members from princely States were nominated.", "The notes list 208 Congress members, 73 Muslim League members, and 15 independents.", "The notes state that princely States and the Muslim League did not participate."] }
+      ]
+    },
+    {
+      "id": "assembly-objectives",
+      "quickNote": "Objectives of the Constituent Assembly",
+      "blocks": [
+        { "type": "list", "items": ["To make the Constitution of India.", "To act as Parliament until a Parliament was formed."] }
+      ]
+    },
+    {
+      "id": "first-assembly-meeting",
+      "quickNote": "First meeting: 9 December 1946, New Delhi",
+      "blocks": [
+        { "type": "list", "items": ["211 members attended.", "Dr. Sachchidananda Sinha was the first, temporary President of the Constituent Assembly, as the oldest member."] }
+      ]
+    },
+    {
+      "id": "second-assembly-meeting",
+      "quickNote": "Second meeting: 11 December 1946",
+      "blocks": [
+        { "type": "paragraph", "text": "Dr. Rajendra Prasad was elected President (permanent)." },
+        { "type": "paragraph", "text": "The notes name H. C. Mookerjee and V. T. Krishnamachari as the two elected Vice Presidents." }
+      ]
+    },
+    {
+      "id": "third-assembly-meeting",
+      "quickNote": "Third meeting: 13 December 1946",
+      "blocks": [
+        { "type": "paragraph", "text": "Jawaharlal Nehru drafted and introduced the Objectives Resolution, the vision of the Indian Constitution. It was not passed that day; it was passed on 22 January 1947. The notes describe the Preamble as the modern form of the Objectives Resolution." }
+      ]
+    },
+    {
+      "id": "mountbatten-plan-1947",
+      "quickNote": "Mountbatten Plan (1947): Partition",
+      "blocks": [
+        { "type": "paragraph", "text": "After Partition, 299 members remained in India's Constituent Assembly out of the original 389." },
+        { "type": "heading", "text": "Major committees and chairpersons" },
+        { "type": "list", "items": ["Jawaharlal Nehru: Union Constitution Committee, Union Powers Committee, and States Committee.", "Dr. Rajendra Prasad: Steering Committee and Rules of Procedure Committee.", "Sardar Vallabhbhai Patel: Provincial Constitution Committee and Advisory Committee on Fundamental Rights.", "Dr. B. R. Ambedkar: Drafting Committee.", "Fundamental Rights Sub-Committee: J. B. Kripalani.", "House Committee: B. Pattabhi Sitaramayya.", "Committee on Minorities, Tribal and Excluded Areas: Vallabhbhai Patel.", "Ad hoc Committee on the National Flag: Dr. Rajendra Prasad.", "Advisory Committee on Fundamental Rights: Vallabhbhai Patel."] },
+        { "type": "paragraph", "text": "The Assembly had 8 major committees and 13 minor committees." }
+      ]
+    },
+    {
+      "id": "drafting-committee",
+      "quickNote": "Drafting Committee: 7 members, 29 August 1947",
+      "blocks": [
+        { "type": "list", "items": ["Dr. B. R. Ambedkar (Chairman).", "N. Gopalaswamy Ayyangar.", "Alladi Krishnaswami Ayyar.", "Dr. K. M. Munshi.", "Sayad Mohammad Saadullah.", "N. Madhava Rau replaced B. L. Mitter, who resigned due to ill health.", "T. T. Krishnamachari replaced D. P. Khaitan, who died in 1948."] },
+        { "type": "heading", "text": "Drafts and discussion" },
+        { "type": "list", "items": ["First Draft: February 1948.", "Second Draft: October 1948.", "Final Draft: 4 November 1948.", "The drafts were presented in Parliament and published so the public could review them and offer suggestions.", "7,653 amendments were submitted; 2,473 were discussed."] },
+        { "type": "heading", "text": "Adoption and signing" },
+        { "type": "list", "items": ["The Constitution was adopted on 26 November 1949 and came into force on 26 January 1950.", "284 of the 299 members present signed the Constitution on 24 January 1950.", "The Constitution had a Preamble, 395 Articles, and 8 Schedules.", "Some provisions, including Articles 5–9, 60, 324, 366, 367, 379, and 380, came into force on 26 November 1949.", "The notes connect 26 January with the Lahore Session's 1929 declaration and the celebration of Independence Day each year from 1930."] }
+      ]
+    },
+    {
+      "id": "time-to-frame",
+      "quickNote": "Making the Indian Constitution took 2 years, 11 months, and 18 days",
+      "blocks": [
+        { "type": "list", "items": ["The Constituent Assembly held 11 sessions.", "There were 15 women in the Constituent Assembly out of 299 members.", "B. N. Rau was the Legal Adviser.", "H. V. R. Iyengar was the Secretary of the Constituent Assembly.", "Prem Bihari Narain Raizada was the calligrapher who handwrote the Constitution.", "The total expense was 64 lakh rupees.", "The current National Flag was adopted on 24 January 1950.", "India became a member of the Commonwealth in 1949; the notes describe it as a group of nations once ruled by the British Government."] }
+      ]
+    },
+    {
+      "id": "three-pillars",
+      "quickNote": "Three Pillars of the Constitution",
+      "blocks": [
+        { "type": "list", "items": ["Legislative: Parliament and State Legislatures.", "Executive: policy makers, permanent executive (bureaucrats), and temporary executive (ministers, with a five-year term).", "Judicial: the Supreme Court."] }
+      ]
+    },
+    {
+      "id": "constitution-at-commencement",
+      "quickNote": "26 January 1950",
+      "blocks": [
+        { "type": "paragraph", "text": "At commencement, the Constitution had a Preamble, 22 Parts, 395 Articles, and 8 Schedules." }
+      ]
+    },
+    {
+      "id": "constitution-current-figures",
+      "quickNote": "Currently",
+      "blocks": [
+        { "type": "paragraph", "text": "The figures written in the supplied notes are: a Preamble, 25 Parts, 448 Articles, and 12 Schedules." }
+      ]
+    },
+    {
+      "id": "parts-mnemonic-first",
+      "quickNote": "25 Parts remembering trick: “U US to UP to Meet Child of Shyam & Ram”",
+      "blocks": [
+        { "type": "list", "items": ["U — Union and its territory (Part I).", "Can — Citizenship (Part II).", "Fly — Fundamental Rights (Part III).", "Directly — Directive Principles and State Policy (Part IV).", "From — Fundamental Duties (Part IVA).", "U — Union Government (Part V).", "S — State Government (Part VI).", "U — Union Territories (Part VIII).", "P — Panchayats (Part IX).", "Meet — Municipalities (Part IXA).", "Child — Co-operative Societies (Part IXB).", "Shyam — Schedules and Tribal Areas (Part X).", "Ram — Relationship between Union and States (Part XI)."] },
+        { "type": "paragraph", "text": "These are 13 Parts; the remaining 12 are on the next page of the notes." }
+      ]
+    },
+    {
+      "id": "parts-mnemonic-second",
+      "quickNote": "“Fruits Taste Sweet To Eat So Only Eat Maggie As Tasty Snack”",
+      "blocks": [
+        { "type": "list", "items": ["Fruits — Finance, Property, Contracts and Suits (Part XII).", "Taste — Trade, Commerce and Intercourse within the Territory of India (Part XIII).", "Sweet — Services under the Union and the States (Part XIV).", "To — Tribunals (Part XIVA).", "Fat — Elections (Part XV).", "So — Special Provisions Relating to Certain Classes (Part XVI).", "Only — Official Language (Part XVII).", "Eat — Emergency Provisions (Part XVIII).", "Maggie — Miscellaneous (Part XIX).", "As — Amendment of the Constitution (Part XX).", "Tasty — Temporary, Transitional and Special Provisions (Part XXI).", "Snack — Short Title, Commencement, Authoritative Text in Hindi and Repeals (Part XXII).", "Total: 25 Parts."] }
+      ]
+    },
+    {
+      "id": "schedules-mnemonic",
+      "quickNote": "Schedules remembering trick: 12 Schedules — “TEARS OF OLD PM”",
+      "blocks": [
+        { "type": "list", "items": ["T — Territories: States and Union Territories.", "E — Emoluments: President and Governor.", "A — Affirmations: forms of oaths and affirmations.", "R — Rajya Sabha: allocation of seats.", "S — Scheduled Areas: protection of tribal or Scheduled Areas.", "O — Other Tribal Areas: administration of other tribal areas.", "F — Federal Structure.", "O — Official Language.", "L — Land Reforms.", "D — Anti-Defection Law.", "P — Panchayat Raj powers.", "M — Municipalities powers."] }
+      ]
+    },
+    {
+      "id": "first-schedule",
+      "quickNote": "First Schedule: Territories",
+      "blocks": [
+        { "type": "list", "items": ["Names of the States and Union Territories and their jurisdiction.", "Changes in borders and laws used to make those changes.", "The notes state that the 7th Constitutional Amendment in 1956 made the first change in the First Schedule and created Andhra Pradesh from Madras/Hyderabad."] }
+      ]
+    },
+    {
+      "id": "second-schedule",
+      "quickNote": "Second Schedule: Emoluments",
+      "blocks": [
+        { "type": "paragraph", "text": "Provisions related to salary, privileges, and allowances for:" },
+        { "type": "list", "items": ["President of India.", "Governor of a State.", "Speaker and Deputy Speaker of the Lok Sabha.", "Chairman and Deputy Chairman of the Rajya Sabha.", "Speaker and Deputy Chairman of a State Legislature.", "Judges of the Supreme Court and High Courts.", "Comptroller and Auditor General of India (CAG).", "Chairman and Deputy Chairman of the Council of States."] }
+      ]
+    },
+    {
+      "id": "third-schedule",
+      "quickNote": "Third Schedule: Affirmation/Oath",
+      "blocks": [
+        { "type": "paragraph", "text": "Lists the forms of oath for holders of various constitutional offices and candidates." },
+        { "type": "list", "items": ["Union Ministers.", "Parliament election candidates.", "Members of Parliament.", "Supreme Court Judges.", "Comptroller and Auditor General (CAG).", "State Ministers and members of State Legislatures.", "High Court Judges."] }
+      ]
+    },
+    {
+      "id": "fourth-schedule",
+      "quickNote": "Fourth Schedule: Rajya Sabha",
+      "blocks": [
+        { "type": "paragraph", "text": "Provides for the allocation of seats for States and Union Territories in the Rajya Sabha." }
+      ]
+    },
+    {
+      "id": "fifth-schedule",
+      "quickNote": "Fifth Schedule: Scheduled Areas",
+      "blocks": [
+        { "type": "paragraph", "text": "Administration and control of Scheduled Areas and Scheduled Tribes. The notes describe these as groups of indigenous people identified in the Constitution who are struggling socio-economically." },
+        { "type": "paragraph", "text": "The 10 States listed are Andhra Pradesh, Chhattisgarh, Gujarat, Himachal Pradesh, Jharkhand, Madhya Pradesh, Maharashtra, Odisha, Rajasthan, and Telangana." }
+      ]
+    },
+    {
+      "id": "sixth-schedule",
+      "quickNote": "Sixth Schedule: Other Tribal Areas",
+      "blocks": [
+        { "type": "paragraph", "text": "Applies to tribal areas in Assam, Meghalaya, Tripura, and Mizoram. The Sixth Schedule allows the formation of Autonomous District Councils." },
+        { "type": "paragraph", "text": "Articles 244(1) and 275(1)." }
+      ]
+    },
+    {
+      "id": "seventh-schedule",
+      "quickNote": "Seventh Schedule: Federal Structure",
+      "blocks": [
+        { "type": "paragraph", "text": "Divides powers between the Union and States through three lists." },
+        { "type": "table", "columns": ["List", "Originally", "Currently", "Who can make laws"], "rows": [["Union List", "97", "100", "Union"], ["State List", "66", "61", "State"], ["Concurrent List", "47", "52", "Both Union and State"]] },
+        { "type": "paragraph", "text": "The notes add that Union-list laws may be implemented by State bodies accordingly." }
+      ]
+    },
+    {
+      "id": "union-list",
+      "quickNote": "Union List (100 subjects)",
+      "blocks": [
+        { "type": "list", "items": ["Defence.", "Atomic energy.", "Foreign affairs.", "War and peace.", "Banking.", "Railways.", "Post and telegraph.", "Airways.", "Ports.", "Foreign trade.", "Currency and coinage.", "The notes continue the list with “etc.”"] }
+      ]
+    },
+    {
+      "id": "state-list",
+      "quickNote": "State List (61 subjects)",
+      "blocks": [
+        { "type": "list", "items": ["Agriculture.", "Police.", "Prison.", "Local government.", "Public health.", "Land.", "Liquor.", "Trade and commerce.", "Livestock and animal husbandry.", "State public services.", "The notes continue the list with “etc.”"] }
+      ]
+    },
+    {
+      "id": "concurrent-list",
+      "quickNote": "Concurrent List (52 subjects)",
+      "blocks": [
+        { "type": "list", "items": ["Education.", "Transfer of property other than agricultural land.", "Forests.", "Trade unions.", "Adulteration.", "Adaptation and succession.", "The notes continue the list with “etc.”"] }
+      ]
+    },
+    {
+      "id": "residual-powers",
+      "quickNote": "“5 subjects” moved from the State List to the Concurrent List",
+      "blocks": [
+        { "type": "paragraph", "text": "Residual powers: a subject not listed can be legislated on only by the Union. Article 248 gives the Union exclusive power in this case." },
+        { "type": "list", "items": ["Education.", "Forests.", "Protection of wild animals and birds.", "Weights and measures.", "Administration of justice, constitution and organization of all courts except the Supreme Court and High Courts."] }
+      ]
+    },
+    {
+      "id": "eighth-schedule",
+      "quickNote": "Eighth Schedule: Official Language",
+      "blocks": [
+        { "type": "paragraph", "text": "Articles 343 to 351. The notes state that the Eighth Schedule originally had 14 languages and currently has 22." },
+        { "type": "list", "items": ["Assamese.", "Bengali.", "Gujarati.", "Hindi.", "Kannada.", "Kashmiri.", "Konkani.", "Malayalam.", "Manipuri.", "Marathi.", "Nepali.", "Oriya.", "Punjabi.", "Sanskrit.", "Sindhi.", "Tamil.", "Telugu.", "Urdu.", "Bodo.", "Santhali.", "Maithili.", "Dogri."] },
+        { "type": "heading", "text": "Languages added by amendment" },
+        { "type": "list", "items": ["Sindhi — 21st Amendment, 1967.", "Konkani, Manipuri, and Nepali — 71st Amendment, 1992.", "Bodo, Dogri, Maithili, and Santhali — 92nd Amendment, 2003."] },
+        { "type": "heading", "text": "Classical language status noted in the PDF" },
+        { "type": "list", "items": ["Tamil (2004).", "Sanskrit (2005).", "Kannada (2008).", "Telugu (2008).", "Malayalam (2013).", "Odia (2014)."] }
+      ]
+    },
+    {
+      "id": "ninth-schedule",
+      "quickNote": "Ninth Schedule: Land Reforms",
+      "blocks": [
+        { "type": "paragraph", "text": "Added later. The notes connect it with abolition of the Zamindari System through the First Amendment, 1951." }
+      ]
+    },
+    {
+      "id": "tenth-schedule",
+      "quickNote": "Tenth Schedule: Anti-Defection Law",
+      "blocks": [
+        { "type": "paragraph", "text": "Provides for disqualification of Members of Parliament and Members of Legislative Assemblies on the ground of defection (changing party after winning)." },
+        { "type": "paragraph", "text": "52nd Amendment, 1985." }
+      ]
+    },
+    {
+      "id": "eleventh-schedule",
+      "quickNote": "Eleventh Schedule: Panchayats",
+      "blocks": [
+        { "type": "paragraph", "text": "Specifies the powers, authority, and responsibilities of Panchayats across 29 matters." },
+        { "type": "paragraph", "text": "73rd Amendment, 1992. The notes say Panchayats had previously been included in the Directive Principles of State Policy." }
+      ]
+    },
+    {
+      "id": "twelfth-schedule",
+      "quickNote": "Twelfth Schedule: Municipalities",
+      "blocks": [
+        { "type": "paragraph", "text": "Specifies the powers, authority, and responsibilities of Municipalities across 18 matters." },
+        { "type": "paragraph", "text": "74th Amendment, 1992." }
+      ]
     }
   ]
 }
