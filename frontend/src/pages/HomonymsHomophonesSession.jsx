@@ -252,19 +252,15 @@ export default function HomonymsHomophonesSession({
     setSelectedDeckIds([]);
   };
 
-  const reviseSelectedDecks = () => {
-    clearSavedProgress();
-    const cards = savedDecks
-      .filter((d) => selectedDeckIds.includes(d.id))
-      .flatMap((d) => d.unknownCards);
-
-    setActiveDeck(cards);
-    setOriginalDeck(cards);
-    setKnownDeck([]);
-    setUnknownDeck([]);
-    setLastAction(null);
-
-    setSavedDecks((p) => p.filter((d) => !selectedDeckIds.includes(d.id)));
+  const removeSelectedDecks = () => {
+    if (selectedDeckIds.length === 0) return;
+    const confirmed = window.confirm(
+      `Remove ${selectedDeckIds.length} selected deck${selectedDeckIds.length === 1 ? "" : "s"}?`
+    );
+    if (!confirmed) return;
+    setSavedDecks((decks) =>
+      decks.filter((deck) => !selectedDeckIds.includes(deck.id))
+    );
     setSelectedDeckIds([]);
   };
 
@@ -342,9 +338,6 @@ export default function HomonymsHomophonesSession({
                   <button style={secondaryBtn} onClick={() => reviseSingleDeck(deck)}>
                     ▶ Revise
                   </button>
-                  <button style={secondaryBtn} onClick={() => reviseSingleDeck(deck)}>
-                    ▶ Revise Selected
-                  </button>
                 </div>
               </div>
             ))}
@@ -352,11 +345,11 @@ export default function HomonymsHomophonesSession({
             {savedDecks.length > 0 && (
               <div style={{ display: "flex", gap: "10px", marginTop: "14px" }}>
                 <button
-                  style={secondaryBtn}
+                  style={dangerBtn}
                   disabled={selectedDeckIds.length === 0}
-                  onClick={reviseSelectedDecks}
+                  onClick={removeSelectedDecks}
                 >
-                  ▶ Revise Selected
+                  🗑 Remove
                 </button>
                 <button style={secondaryBtn} onClick={reviseAllDecks}>
                   ▶ Revise All
@@ -508,6 +501,15 @@ const disabledBtn = {
   ...secondaryBtn,
   opacity: 0.5,
   cursor: "not-allowed",
+};
+
+const dangerBtn = {
+  padding: "10px 14px",
+  background: "#fff",
+  color: "#d32f2f",
+  border: "1px solid #d32f2f",
+  borderRadius: "10px",
+  cursor: "pointer",
 };
 
 const stats = {

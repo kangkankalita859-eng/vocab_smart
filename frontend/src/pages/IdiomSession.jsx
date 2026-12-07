@@ -19,6 +19,7 @@ import {
   getVocabDeckSessionCards,
   loadIdiomDeckCollection,
   mergeVocabDecks,
+  removeVocabDeck,
   reorderVocabDeckSession,
   saveIdiomDeckCollection,
   undoVocabDeckAction,
@@ -243,10 +244,26 @@ export default function IdiomSession({
     commit(result.collection);
   };
 
-  const handleReviseSelected = () => {
-    if (selectedDeckIds.length !== 1) return;
-    const deck = visibleDecks.find((item) => item.id === selectedDeckIds[0]);
-    if (deck && deck.kind !== "main") reviseDeck(deck);
+  const handleRemoveSelected = () => {
+    const currentCollection = collectionRef.current;
+    if (!currentCollection || selectedDeckIds.length === 0) return;
+
+    const removableIds = selectedDeckIds.filter((deckId) =>
+      currentCollection.decks.some((deck) => deck.id === deckId && deck.kind !== "main")
+    );
+    if (removableIds.length === 0) return;
+
+    const confirmed = window.confirm(
+      `Remove ${removableIds.length} selected deck${removableIds.length === 1 ? "" : "s"}?`
+    );
+    if (!confirmed) return;
+
+    let nextCollection = currentCollection;
+    removableIds.forEach((deckId) => {
+      nextCollection = removeVocabDeck(nextCollection, deckId);
+    });
+    setSelectedDeckIds([]);
+    commit(nextCollection);
   };
 
   const shuffleDeck = () => {
@@ -310,12 +327,6 @@ export default function IdiomSession({
                 <button style={deckActionBtn} onClick={() => reviseDeck(deck)}>
                   ▶ Revise
                 </button>
-                <button
-                  style={deckActionBtn}
-                  onClick={() => reviseDeck(deck)}
-                >
-                  ▶ Revise Selected
-                </button>
               </div>
             )}
           </div>
@@ -323,15 +334,12 @@ export default function IdiomSession({
       </div>
       <div className="flash-vocab-deck-actions">
         <button
-          style={secondaryBtn}
-          disabled={
-            selectedDeckIds.length !== 1 ||
-            visibleDecks.find((deck) => deck.id === selectedDeckIds[0])?.kind === "main"
-          }
-          title="Select one saved deck to revise; select two or more decks to merge."
-          onClick={handleReviseSelected}
+          style={removeBtn}
+          disabled={selectedDeckIds.length === 0}
+          title="Remove the checked decks."
+          onClick={handleRemoveSelected}
         >
-          Revise Selected
+          Remove
         </button>
         <button
           style={primaryBtn}
@@ -562,6 +570,13 @@ const deckActionBtn = {
   padding: "7px 4px",
   fontSize: 11,
   minWidth: 0,
+};
+
+const removeBtn = {
+  ...secondaryBtn,
+  color: "#c62828",
+  backgroundColor: "#ffebee",
+  borderColor: "#f44336",
 };
 
 const statusNotice = {
