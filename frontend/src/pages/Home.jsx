@@ -615,6 +615,8 @@ const mainContainer = {
 
 const content = {
   flex: 1,
+  minWidth: 0,
+  boxSizing: "border-box",
   padding: "40px",
   paddingTop: "80px", // Add padding for fixed navbar
   overflowY: "auto",

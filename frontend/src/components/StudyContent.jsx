@@ -4,7 +4,7 @@ import { constitutionDiagrams, constitutionTopics } from "../data/constitutionTo
 function ContentBlock({ block }) {
   switch (block.type) {
     case "heading": {
-      const Tag = block.level === 3 ? "h3" : "h2";
+      const Tag = block.level === 3 ? "h4" : "h3";
       return <Tag className="study-content-heading">{block.text}</Tag>;
     }
     case "paragraph":
@@ -92,14 +92,21 @@ function TopicAccordion({ topic }) {
           className="study-topic-accordion-trigger"
           type="button"
           aria-expanded={isExpanded}
+          aria-controls={`${topic.id}-notes`}
           onClick={() => setIsExpanded((expanded) => !expanded)}
         >
           <span>{topic.title}</span>
-          <span className="study-topic-accordion-icon" aria-hidden="true">{isExpanded ? "−" : "+"}</span>
+          <span className="study-topic-accordion-action" aria-hidden="true">
+            {isExpanded ? "Hide detailed notes −" : "View detailed notes +"}
+          </span>
         </button>
       </h2>
-      {isExpanded && (
-        <div className="study-topic-accordion-content">
+      <div
+        className="study-topic-accordion-content"
+        id={`${topic.id}-notes`}
+        hidden={!isExpanded}
+      >
+        {isExpanded && <>
           {isLoading && <p>Loading notes…</p>}
           {loadError && (
             <div className="study-content-warning" role="alert">
@@ -124,8 +131,8 @@ function TopicAccordion({ topic }) {
               ))}
             </div>
           ))}
-        </div>
-      )}
+        </>}
+      </div>
     </article>
   );
 }
