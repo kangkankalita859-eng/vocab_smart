@@ -262,20 +262,23 @@
 }
 
 .flash-vocab-deck-chip {
-  flex: 0 0 170px;
+  flex: 0 0 145px;
   width: auto !important;
-  min-width: 170px;
+  min-width: 145px;
+  padding: 6px 8px !important;
 }
 
 .flash-vocab-deck-chip--main {
-  flex-basis: 150px;
-  min-width: 150px;
+  flex-basis: 135px;
+  min-width: 135px;
 }
 
 .flash-vocab-deck-chip button {
   flex: 1 1 0;
   min-width: 0;
   box-sizing: border-box;
+  padding: 6px 2px !important;
+  font-size: 10px !important;
 }
 
 .flash-vocab-deck-card-actions {
@@ -295,13 +298,13 @@
 
 @media (max-width: 600px) {
   .flash-vocab-deck-chip {
-    flex: 0 0 150px;
-    min-width: 150px;
+    flex: 0 0 125px;
+    min-width: 125px;
     padding: 7px !important;
   }
 
   .flash-vocab-deck-chip--main {
-    flex-basis: 130px;
-    min-width: 130px;
+    flex-basis: 115px;
+    min-width: 115px;
   }
 }
