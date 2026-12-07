@@ -163,6 +163,35 @@
   font-size: 15px;
 }
 
+.study-quick-notes {
+  margin: 0 0 10px;
+}
+
+.study-quick-notes h3 {
+  margin: 0 0 6px;
+  color: #9f1239;
+  font-size: 12px;
+}
+
+.study-quick-notes ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.study-quick-notes li {
+  padding: 7px 9px;
+  border: 1px solid #dc6b75;
+  border-radius: 3px;
+  background: #fffafa;
+  color: #374151;
+  font-size: 12px;
+  line-height: 1.45;
+}
+
 .study-topic-accordion-trigger {
   display: flex;
   width: 100%;

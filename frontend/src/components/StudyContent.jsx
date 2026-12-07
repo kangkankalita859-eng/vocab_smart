@@ -101,6 +101,12 @@ function TopicAccordion({ topic }) {
           </span>
         </button>
       </h2>
+      <section className="study-quick-notes" aria-label={`${topic.title} quick notes`}>
+        <h3>Quick notes</h3>
+        <ul>
+          {topic.quickNotes.map((note) => <li key={note}>{note}</li>)}
+        </ul>
+      </section>
       <div
         className="study-topic-accordion-content"
         id={`${topic.id}-notes`}
@@ -143,7 +149,7 @@ export default function StudyContent({ onBack }) {
       <button className="study-back-button" onClick={onBack}>← General Studies subjects</button>
       <p className="study-breadcrumb">General Studies <span>›</span> Constitution of India</p>
       <h1>Constitution of India</h1>
-      <p className="study-topic-intro">Open a topic for its quick-revision summary and detailed notes.</p>
+      <p className="study-topic-intro">Quick notes are shown for revision. Open a topic to read its detailed notes.</p>
       <div className="study-topic-list">
         {constitutionTopics.map((topic) => <TopicAccordion key={topic.id} topic={topic} />)}
       </div>
