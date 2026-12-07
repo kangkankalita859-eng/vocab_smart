@@ -19,7 +19,6 @@ import {
   getVocabDeckSessionCards,
   loadIdiomDeckCollection,
   mergeVocabDecks,
-  removeVocabDeck,
   reorderVocabDeckSession,
   saveIdiomDeckCollection,
   undoVocabDeckAction,
@@ -234,20 +233,6 @@ export default function IdiomSession({
     }
   };
 
-  const handleRemoveDeck = (deck) => {
-    if (deck.kind === "main") return;
-    const confirmed = window.confirm(
-      `Remove ${deck.name}? Its ${deck.cards.length} remaining idioms will return to Main Deck.`
-    );
-    if (!confirmed) return;
-
-    setSelectedDeckIds((ids) => ids.filter((id) => id !== deck.id));
-    const currentCollection = collectionRef.current;
-    if (currentCollection) {
-      commit(removeVocabDeck(currentCollection, deck.id));
-    }
-  };
-
   const handleMerge = () => {
     const currentCollection = collectionRef.current;
     if (!currentCollection || selectedDeckIds.length < 2) return;
@@ -325,8 +310,11 @@ export default function IdiomSession({
                 <button style={deckActionBtn} onClick={() => reviseDeck(deck)}>
                   ▶ Revise
                 </button>
-                <button style={removeBtn} onClick={() => handleRemoveDeck(deck)}>
-                  Remove
+                <button
+                  style={deckActionBtn}
+                  onClick={() => reviseDeck(deck)}
+                >
+                  ▶ Revise Selected
                 </button>
               </div>
             )}
@@ -574,13 +562,6 @@ const deckActionBtn = {
   padding: "7px 4px",
   fontSize: 11,
   minWidth: 0,
-};
-
-const removeBtn = {
-  ...deckActionBtn,
-  color: "#c62828",
-  backgroundColor: "#ffebee",
-  borderColor: "#f44336",
 };
 
 const statusNotice = {

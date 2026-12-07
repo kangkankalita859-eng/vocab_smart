@@ -22,7 +22,6 @@ import {
   getLegacyVocabDeckCollectionOwner,
   loadVocabDeckCollection,
   mergeVocabDecks,
-  removeVocabDeck,
   reorderVocabDeckSession,
   saveVocabDeckCollection,
   undoVocabDeckAction,
@@ -339,19 +338,6 @@ export default function Session({
     if (collectionRef.current) commit(collectionRef.current);
   };
 
-  const handleRemoveDeck = (deck) => {
-    if (deck.kind === "main") return;
-    const confirmed = window.confirm(
-      `Remove ${deck.name}? Its ${deck.cards.length} remaining cards will return to Main Deck.`
-    );
-    if (!confirmed) return;
-
-    setSelectedDeckIds((ids) => ids.filter((id) => id !== deck.id));
-    if (collectionRef.current) {
-      commit(removeVocabDeck(collectionRef.current, deck.id));
-    }
-  };
-
   const handleMerge = () => {
     const currentCollection = collectionRef.current;
     if (!currentCollection || selectedDeckIds.length < 2) return;
@@ -443,11 +429,10 @@ export default function Session({
                   ▶ Revise
                 </button>
                 <button
-                  style={removeBtn}
-                  className="flash-session-remove-button"
-                  onClick={() => handleRemoveDeck(deck)}
+                  style={deckActionBtn}
+                  onClick={() => reviseDeck(deck)}
                 >
-                  Remove
+                  ▶ Revise Selected
                 </button>
               </div>
             )}
@@ -704,13 +689,6 @@ const deckActionBtn = {
   padding: "7px 4px",
   fontSize: 11,
   minWidth: 0,
-};
-
-const removeBtn = {
-  ...deckActionBtn,
-  color: "#c62828",
-  backgroundColor: "#ffebee",
-  borderColor: "#f44336",
 };
 
 const stats = {

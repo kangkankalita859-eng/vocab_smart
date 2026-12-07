@@ -282,17 +282,6 @@ export default function HomonymsHomophonesSession({
     setSelectedDeckIds([]);
   };
 
-  const removeDeck = (deck) => {
-    if (
-      window.confirm(
-        `Are you sure you want to remove Deck ${savedDecks.indexOf(deck) + 1} with ${deck.unknownCards.length} cards?`
-      )
-    ) {
-      setSavedDecks((p) => p.filter((d) => d.id !== deck.id));
-      setSelectedDeckIds((p) => p.filter((id) => id !== deck.id));
-    }
-  };
-
   const handleApplyRange = (c) => {
     clearSavedProgress();
     setLastAction(null);
@@ -353,8 +342,8 @@ export default function HomonymsHomophonesSession({
                   <button style={secondaryBtn} onClick={() => reviseSingleDeck(deck)}>
                     ▶ Revise
                   </button>
-                  <button style={dangerBtn} onClick={() => removeDeck(deck)}>
-                    🗑 Remove
+                  <button style={secondaryBtn} onClick={() => reviseSingleDeck(deck)}>
+                    ▶ Revise Selected
                   </button>
                 </div>
               </div>
@@ -519,15 +508,6 @@ const disabledBtn = {
   ...secondaryBtn,
   opacity: 0.5,
   cursor: "not-allowed",
-};
-
-const dangerBtn = {
-  padding: "10px 14px",
-  background: "#fff",
-  color: "#d32f2f",
-  border: "1px solid #d32f2f",
-  borderRadius: "10px",
-  cursor: "pointer",
 };
 
 const stats = {
