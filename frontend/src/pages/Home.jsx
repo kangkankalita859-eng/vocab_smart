@@ -5,6 +5,7 @@ import PYQDisplay from "../components/PYQDisplay";
 import useMobile from "../hooks/useMobile";
 import Constitution from "./Constitution";
 import StudyContent from "../components/StudyContent";
+import { constitutionTopics } from "../data/constitutionTopics";
 import "../styles/study-content.css";
 
 // Data structure for subject-specific content
@@ -127,6 +128,26 @@ const subjectContent = {
     ]
   }
 };
+
+const generalStudiesSubjects = [
+  {
+    title: "📜 Constitution of India",
+    description: "Quick revision and detailed notes on the Constitution",
+    topic: "Constitution of India",
+    color: "#795548",
+    status: "available"
+  },
+  {
+    title: "🌍 Geography",
+    description: "Indian and world geography, maps, and physical features",
+    topic: "Geography",
+    color: "#2196f3",
+    status: "available"
+  },
+  { title: "🏛️ Polity", description: "Government, institutions, and political processes", color: "#7b1fa2", status: "coming-soon" },
+  { title: "🔬 Science", description: "Important science concepts for General Studies", color: "#4caf50", status: "coming-soon" },
+  { title: "📰 Current Affairs", description: "Important national and international updates", color: "#ff9800", status: "coming-soon" }
+];
 
 export default function Home({ accountMenu, onStart, onIdioms, onSynonymsAntonyms, onHomonymsHomophones, onEnglishVocab, onGrammar, onNarration, onVoiceChange, onError, onSentenceImprovement, onVocabTest, onGeometry, onGeography, onIndiaMap, onMapDrawing, onConstitution, onSchedules, onParts }) {
   const [selectedSubject, setSelectedSubject] = useState("");
@@ -284,7 +305,7 @@ export default function Home({ accountMenu, onStart, onIdioms, onSynonymsAntonym
         {selectedSubject === "gs" && selectedTopic.startsWith("constitution:") ? (
           <StudyContent
             topicId={selectedTopic.split(":")[1]}
-            onBack={() => setSelectedTopic("")}
+            onBack={() => setSelectedTopic("Constitution of India")}
           />
         ) : showPYQ ? (
           <PYQDisplay 
@@ -343,7 +364,7 @@ export default function Home({ accountMenu, onStart, onIdioms, onSynonymsAntonym
             
               {!isMobile && (
                 <h1 style={title}>
-                  {selectedTopic && subjectContent[selectedSubject] 
+                  {selectedSubject && subjectContent[selectedSubject]
                     ? subjectContent[selectedSubject].title 
                     : "Smart Vocabulary Trainer"
                   }
@@ -352,10 +373,13 @@ export default function Home({ accountMenu, onStart, onIdioms, onSynonymsAntonym
             
               {!isMobile && (
                 <p style={subtitle}>
-                  {selectedTopic
-                    ? `Choose a resource for ${selectedTopic} to start your preparation` 
-                    : "Choose a section to start your preparation"
-                  }
+                  {selectedSubject === "gs" && !selectedTopic
+                    ? "Choose a General Studies subject to start your preparation"
+                    : selectedTopic === "Constitution of India"
+                      ? "Choose a Constitution topic for quick revision and detailed notes"
+                      : selectedTopic
+                        ? `Choose a resource for ${selectedTopic} to start your preparation`
+                        : "Choose a section to start your preparation"}
                 </p>
               )}
             
@@ -396,12 +420,46 @@ export default function Home({ accountMenu, onStart, onIdioms, onSynonymsAntonym
                   fontSize: "14px"
                 }}
               >
-                ← Back to Topics
+                {selectedTopic === "Constitution of India" ? "← All General Studies subjects" : "← Back to Topics"}
               </button>
             )}
             
               <div ref={topicSectionRef} style={grid}>
-              {selectedTopic ? (
+              {selectedSubject === "gs" && !selectedTopic ? (
+                generalStudiesSubjects.map((subject) => (
+                  <div
+                    key={subject.title}
+                    style={{
+                      ...card,
+                      borderColor: subject.status === "available" ? subject.color : "#e0e0e0",
+                      opacity: subject.status === "available" ? 1 : 0.65,
+                      cursor: subject.status === "available" ? "pointer" : "not-allowed"
+                    }}
+                    onClick={() => subject.status === "available" && setSelectedTopic(subject.topic)}
+                  >
+                    <h3>{subject.title}</h3>
+                    <p>{subject.description}</p>
+                    <span style={{
+                      ...activeTag,
+                      backgroundColor: subject.status === "available" ? subject.color : "#6c757d"
+                    }}>
+                      {subject.status === "available" ? "Available" : "Coming Soon"}
+                    </span>
+                  </div>
+                ))
+              ) : selectedSubject === "gs" && selectedTopic === "Constitution of India" ? (
+                constitutionTopics.map((topic) => (
+                  <div
+                    key={topic.id}
+                    style={{ ...card, borderColor: "#795548" }}
+                    onClick={() => setSelectedTopic(`constitution:${topic.id}`)}
+                  >
+                    <h3>{topic.title}</h3>
+                    <p>Quick revision and detailed study notes</p>
+                    <span style={{ ...activeTag, backgroundColor: "#795548" }}>Available</span>
+                  </div>
+                ))
+              ) : selectedTopic ? (
                 // Show resources only after a sidebar subtopic is selected
                     // Show modules when both subject and topic are selected
                     selectedSubject === 'english' && selectedTopic === 'Vocabulary' ? (

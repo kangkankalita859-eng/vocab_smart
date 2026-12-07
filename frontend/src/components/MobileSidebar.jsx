@@ -1,5 +1,4 @@
 import React, { useEffect, useState } from 'react';
-import { constitutionTopics } from '../data/constitutionTopics';
 
 // Data structure for subjects and their subtopics
 const subjectsData = {
@@ -17,14 +16,7 @@ const subjectsData = {
   },
   gs: {
     name: '🌍 General Studies',
-    subtopics: [
-      {
-        id: 'constitution',
-        name: 'Constitution of India',
-        children: constitutionTopics.map(({ id, title }) => ({ id: `constitution:${id}`, name: title })),
-      },
-      'Geography', 'Polity', 'Science', 'Current Affairs'
-    ]
+    subtopics: []
   }
 };
 

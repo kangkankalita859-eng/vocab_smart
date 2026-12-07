@@ -1,13 +1,46 @@
 {
   "title": "Making of the Constitution",
   "blocks": [
-    { "type": "paragraph", 
-    "text": "The Constituent Assembly debated and framed the Constitution after independence. Its members considered India’s conditions, the freedom movement, and constitutional ideas from several countries." 
+    {
+      "type": "callout",
+      "title": "Quick revision",
+      "text": "1922: Gandhi and Swaraj · 1934: M. N. Roy proposes a Constituent Assembly · 1935: INC demands one · 1938: Nehru calls for an elected Assembly free from outside interference · 1940: August Offer · 1942: Cripps Mission · 1946: Cabinet Mission and the Assembly · 26 Nov 1949: adopted · 26 Jan 1950: in force."
     },
-    { "type": "heading", "text": "A brief timeline" },
-    { "type": "list", "ordered": true, "items": ["The Constituent Assembly first met in December 1946.", "The Drafting Committee was formed in 1947, with Dr. B. R. Ambedkar as its chairperson.", "The Assembly adopted the Constitution on 26 November 1949.", "The Constitution came into force on 26 January 1950."] },
-    { "type": "heading", "text": "How to study this topic" },
-    { "type": "paragraph", "text": "For revision, connect each date to the event it marks: the Assembly’s first meeting, adoption, and commencement. Adoption and commencement are different milestones." },
-    { "type": "table", "columns": ["Milestone", "Date"], "rows": [["Constituent Assembly first met", "December 1946"], ["Adoption", "26 November 1949"], ["Commencement", "26 January 1950"]] }
+    {
+      "type": "paragraph",
+      "text": "The Constitution was framed by the Constituent Assembly. Use this timeline to connect the demand for self-rule to the Assembly's work, adoption of the Constitution, and its commencement."
+    },
+    { "type": "heading", "text": "Timeline of constitution-making" },
+    {
+      "type": "table",
+      "columns": ["Date", "Event", "Remember"],
+      "rows": [
+        ["1922", "Mahatma Gandhi spoke of Swaraj (self-rule).", "Early expression of the demand for Indians to shape their own future."],
+        ["1934", "M. N. Roy first proposed the idea of a Constituent Assembly.", "The proposal for a constitution-making body."],
+        ["1935", "The Indian National Congress formally demanded a Constituent Assembly.", "The demand became an official Congress position."],
+        ["1938", "Jawaharlal Nehru called for a Constituent Assembly elected by adult franchise and free from outside interference.", "People's representatives should frame the Constitution."],
+        ["1940", "The August Offer accepted, in principle, that Indians would frame their Constitution.", "A British wartime proposal."],
+        ["1942", "The Cripps Mission proposed a constitution-making body after the war; its proposals were not accepted.", "A failed proposal during the Second World War."],
+        ["1946", "The Cabinet Mission Plan led to the formation of the Constituent Assembly.", "The Assembly first met on 9 December 1946."],
+        ["13 December 1946", "Jawaharlal Nehru introduced the Objectives Resolution.", "It was adopted on 22 January 1947."],
+        ["29 August 1947", "The Drafting Committee was appointed, chaired by Dr. B. R. Ambedkar.", "It prepared the draft Constitution."],
+        ["26 November 1949", "The Constituent Assembly adopted the Constitution.", "Adoption date; it did not come into force on this day."],
+        ["24 January 1950", "Members of the Constituent Assembly signed the Constitution.", "284 members signed it."],
+        ["26 January 1950", "The Constitution came into force and India became a republic.", "Commencement date; celebrated as Republic Day."]
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Important correction",
+      "text": "The original Constitution had 395 Articles, 22 Parts, and 8 Schedules—not 15 Articles. The Constitution was adopted on 26 November 1949 and came into force on 26 January 1950."
+    },
+    {
+      "type": "heading",
+      "text": "Time taken"
+    },
+    {
+      "type": "paragraph",
+      "text": "The Constituent Assembly took 2 years, 11 months, and 18 days to frame the Constitution."
+    }
   ]
 }
