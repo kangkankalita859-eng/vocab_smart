@@ -3,7 +3,7 @@
   width: 100%;
   max-width: 794px;
   margin: 0 auto;
-  padding: 8px 24px 48px;
+  padding: 4px 18px 32px;
   color: #253044;
 }
 
@@ -12,8 +12,8 @@
   border-radius: 8px;
   background: #fff;
   color: #2454a6;
-  padding: 9px 13px;
-  font-size: 14px;
+  padding: 7px 10px;
+  font-size: 13px;
   cursor: pointer;
 }
 
@@ -22,9 +22,9 @@
 }
 
 .study-breadcrumb {
-  margin: 22px 0 8px;
+  margin: 12px 0 6px;
   color: #64748b;
-  font-size: 13px;
+  font-size: 12px;
 }
 
 .study-breadcrumb span {
@@ -32,9 +32,9 @@
 }
 
 .study-content-page > h1 {
-  margin: 0 0 18px;
+  margin: 0 0 12px;
   color: #172554;
-  font-size: 26px;
+  font-size: 24px;
   line-height: 1.2;
 }
 
@@ -45,9 +45,9 @@
 }
 
 .study-content-heading {
-  margin: 20px 0 8px;
+  margin: 14px 0 6px;
   color: #1e3a8a;
-  font-size: 17px;
+  font-size: 16px;
 }
 
 .study-content-heading:first-child {
@@ -57,8 +57,8 @@
 .study-content-paragraph,
 .study-content-list {
   color: #374151;
-  font-size: 14px;
-  line-height: 1.6;
+  font-size: 13px;
+  line-height: 1.55;
 }
 
 .study-content-list {
@@ -143,10 +143,10 @@
 }
 
 .study-topic-intro {
-  margin: 0 0 18px;
+  margin: 0 0 12px;
   color: #64748b;
-  font-size: 14px;
-  line-height: 1.6;
+  font-size: 13px;
+  line-height: 1.5;
 }
 
 .study-topic-list {
@@ -166,16 +166,16 @@
 .study-topic-accordion-trigger {
   display: flex;
   width: 100%;
-  min-height: 44px;
+  min-height: 38px;
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  padding: 10px 0;
+  padding: 7px 0;
   border: 0;
   background: transparent;
   color: #253044;
   font: inherit;
-  font-size: 15px;
+  font-size: 14px;
   font-weight: 600;
   text-align: left;
   cursor: pointer;
@@ -195,7 +195,7 @@
 
 .study-topic-accordion-content {
   min-width: 0;
-  padding: 0 0 18px 12px;
+  padding: 0 0 12px 8px;
 }
 
 .study-retry-button {
@@ -209,20 +209,27 @@
 
 @media (max-width: 700px) {
   .study-content-page {
-    padding: 0 12px 32px;
+    padding: 0 6px 24px;
   }
 
   .study-content-page > h1 {
-    font-size: 23px;
+    font-size: 21px;
+    margin-bottom: 8px;
+  }
+
+  .study-breadcrumb {
+    margin-top: 8px;
   }
 
   .study-topic-accordion-trigger {
     align-items: flex-start;
-    font-size: 14px;
+    font-size: 13px;
+    min-height: 34px;
+    padding: 6px 0;
   }
 
   .study-topic-accordion-action {
-    font-size: 11px;
+    font-size: 10px;
   }
 
   .study-table th,

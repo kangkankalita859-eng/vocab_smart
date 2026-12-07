@@ -294,7 +294,11 @@ export default function Home({ accountMenu, onStart, onIdioms, onSynonymsAntonym
       )}
       
       {/* MAIN CONTENT */}
-      <div ref={contentPanelRef} style={content}>
+      <div
+        ref={contentPanelRef}
+        style={isMobile ? { ...content, padding: "8px", paddingTop: "68px" } : content}
+        className="main-content-panel"
+      >
         {selectedSubject === "gs" && selectedTopic === "Constitution of India" ? (
           <StudyContent onBack={() => setSelectedTopic("")} />
         ) : showPYQ ? (
@@ -617,8 +621,8 @@ const content = {
   flex: 1,
   minWidth: 0,
   boxSizing: "border-box",
-  padding: "40px",
-  paddingTop: "80px", // Add padding for fixed navbar
+  padding: "24px",
+  paddingTop: "64px",
   overflowY: "auto",
   marginLeft: "0px", // No margin on mobile
 };

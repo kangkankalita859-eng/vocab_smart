@@ -2,6 +2,18 @@ body {
   font-family: Arial;
 }
 
+.main-content-panel {
+  padding: 24px;
+  padding-top: 64px;
+}
+
+@media (max-width: 700px) {
+  .main-content-panel {
+    padding: 8px;
+    padding-top: 68px;
+  }
+}
+
 .center {
   display: flex;
   flex-direction: column;
