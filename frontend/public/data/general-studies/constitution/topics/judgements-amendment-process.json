@@ -1,0 +1,10 @@
+{
+  "title": "Important Judgements and the Amendment Process",
+  "blocks": [
+    { "type": "heading", "text": "Landmark constitutional cases" },
+    { "type": "table", "columns": ["Case", "Key principle"], "rows": [["Kesavananda Bharati v. State of Kerala (1973)", "Parliament may amend the Constitution, but cannot damage or destroy its basic structure."], ["Indira Nehru Gandhi v. Raj Narain (1975)", "Applied basic-structure principles to constitutional amendments affecting elections."], ["Maneka Gandhi v. Union of India (1978)", "Interpreted the protections of life and personal liberty under Article 21 broadly and in connection with fairness."], ["Minerva Mills v. Union of India (1980)", "Reaffirmed limits on the amending power and the importance of balance between Fundamental Rights and Directive Principles."], ["S. R. Bommai v. Union of India (1994)", "Confirmed that proclamations under Article 356 are subject to judicial review and discussed federalism and secularism."]] },
+    { "type": "heading", "text": "Constitutional amendment procedure" },
+    { "type": "list", "ordered": true, "items": ["An amendment Bill may be introduced in either House of Parliament; it does not require prior presidential recommendation.", "Each House must pass it separately by the special majority required under Article 368.", "For specified federal provisions, ratification by at least half of the State Legislatures is also required.", "The Bill is presented to the President for assent after the required parliamentary and, where applicable, State ratification steps."] },
+    { "type": "callout", "title": "Key idea", "text": "Article 368 sets out the amending procedure. The basic-structure doctrine limits the substance of amendments; it is not a separate voting procedure." }
+  ]
+}

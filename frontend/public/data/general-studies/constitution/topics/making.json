@@ -1,6 +1,18 @@
 {
   "title": "Making of the Constitution",
   "blocks": [
+    { "type": "heading", "text": "Summary of Topics Covered" },
+    {
+      "type": "list",
+      "items": [
+        "Chronology of constitutional demands: early advocacy associated with Bal Gangadhar Tilak, M. N. Roy’s 1934 proposal for a Constituent Assembly, the Indian National Congress demand in 1935, and Jawaharlal Nehru’s call for Indians to frame their Constitution.",
+        "Colonial negotiations: the August Offer (1940) and Cripps Mission (1942). Congress and the Muslim League rejected the Cripps proposals for different reasons; Gandhi called them a 'post-dated cheque on a crashing bank.'",
+        "Cabinet Mission and Interim Government: the 1946 mission led by Pethick-Lawrence, Stafford Cripps, and A. V. Alexander, and its plans for constitution-making and an interim administration.",
+        "Constituent Assembly formation: election and representation, its inaugural session, Dr. Sachchidananda Sinha as provisional president, and Dr. Rajendra Prasad as permanent president.",
+        "Organizational structure: the Assembly’s committee system, including committees on Fundamental Rights, minorities, and procedure.",
+        "Study tips: revise consistently, make personal notes, and connect historical developments with present-day polity."
+      ]
+    },
     {
       "type": "callout",
       "title": "Quick revision",

@@ -46,40 +46,100 @@ function ContentBlock({ block }) {
   }
 }
 
-export default function StudyContent({ topicId, onBack }) {
-  const topic = constitutionTopics.find((item) => item.id === topicId);
-  const [document, setDocument] = useState(null);
-  const [loadError, setLoadError] = useState(false);
+function TopicAccordion({ topic }) {
+  const [isExpanded, setIsExpanded] = useState(false);
+  const [documents, setDocuments] = useState(null);
+  const [isLoading, setIsLoading] = useState(false);
+  const [loadError, setLoadError] = useState("");
+  const [retryCount, setRetryCount] = useState(0);
 
   useEffect(() => {
-    if (!topic) return;
+    if (!isExpanded || documents) return undefined;
     const controller = new AbortController();
-    setDocument(null);
-    setLoadError(false);
-    fetch(`/data/general-studies/constitution/topics/${topic.id}.json`, { signal: controller.signal })
-      .then((response) => {
-        if (!response.ok) throw new Error(`Unable to load topic ${topic.id}`);
-        return response.json();
-      })
-      .then(setDocument)
-      .catch((error) => {
-        if (error.name !== "AbortError") setLoadError(true);
-      });
-    return () => controller.abort();
-  }, [topic]);
+    let isActive = true;
+    setIsLoading(true);
+    setLoadError("");
 
-  if (!topic) return <section className="study-content-page"><p>Topic not found.</p></section>;
+    Promise.all(topic.contentIds.map(async (contentId) => {
+      const response = await fetch(`/data/general-studies/constitution/topics/${contentId}.json`, {
+        signal: controller.signal
+      });
+      if (!response.ok) throw new Error(`Unable to load ${contentId}`);
+      return response.json();
+    }))
+      .then((loadedDocuments) => {
+        if (isActive) setDocuments(loadedDocuments);
+      })
+      .catch((error) => {
+        if (isActive && error.name !== "AbortError") {
+          setLoadError("Could not load these notes. Please try again.");
+        }
+      })
+      .finally(() => {
+        if (isActive) setIsLoading(false);
+      });
+
+    return () => {
+      isActive = false;
+      controller.abort();
+    };
+  }, [documents, isExpanded, retryCount, topic.contentIds]);
 
   return (
-    <section className="study-content-page">
-      <button className="study-back-button" onClick={onBack}>← All Constitution topics</button>
-      <p className="study-breadcrumb">General Studies <span>›</span> Constitution of India</p>
-      <h1>{document?.title || topic.title}</h1>
-      {loadError ? <p>Could not load this topic. Please try again.</p> : !document ? <p>Loading topic…</p> : (
-        <div className="study-content-body">
-          {document.blocks.map((block, index) => <ContentBlock key={`${block.type}-${index}`} block={block} />)}
+    <article className="study-topic-accordion">
+      <h2 className="study-topic-accordion-heading">
+        <button
+          className="study-topic-accordion-trigger"
+          type="button"
+          aria-expanded={isExpanded}
+          onClick={() => setIsExpanded((expanded) => !expanded)}
+        >
+          <span>{topic.title}</span>
+          <span className="study-topic-accordion-icon" aria-hidden="true">{isExpanded ? "−" : "+"}</span>
+        </button>
+      </h2>
+      {isExpanded && (
+        <div className="study-topic-accordion-content">
+          {isLoading && <p>Loading notes…</p>}
+          {loadError && (
+            <div className="study-content-warning" role="alert">
+              <p>{loadError}</p>
+              <button
+                className="study-retry-button"
+                type="button"
+                onClick={() => {
+                  setDocuments(null);
+                  setRetryCount((count) => count + 1);
+                }}
+              >
+                Retry
+              </button>
+            </div>
+          )}
+          {documents && documents.map((document, documentIndex) => (
+            <div className="study-content-body" key={`${topic.id}-${documentIndex}`}>
+              {documents.length > 1 && <h3 className="study-content-heading">{document.title}</h3>}
+              {document.blocks.map((block, index) => (
+                <ContentBlock key={`${document.title}-${block.type}-${index}`} block={block} />
+              ))}
+            </div>
+          ))}
         </div>
       )}
+    </article>
+  );
+}
+
+export default function StudyContent({ onBack }) {
+  return (
+    <section className="study-content-page">
+      <button className="study-back-button" onClick={onBack}>← General Studies subjects</button>
+      <p className="study-breadcrumb">General Studies <span>›</span> Constitution of India</p>
+      <h1>Constitution of India</h1>
+      <p className="study-topic-intro">Open a topic for its quick-revision summary and detailed notes.</p>
+      <div className="study-topic-list">
+        {constitutionTopics.map((topic) => <TopicAccordion key={topic.id} topic={topic} />)}
+      </div>
     </section>
   );
 }

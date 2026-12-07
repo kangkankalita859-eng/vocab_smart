@@ -1,11 +1,10 @@
-import { useEffect, useRef, useState } from "react";
+import { useRef, useState } from "react";
 import Sidebar from "../components/Sidebar";
 import MobileSidebar from "../components/MobileSidebar";
 import PYQDisplay from "../components/PYQDisplay";
 import useMobile from "../hooks/useMobile";
 import Constitution from "./Constitution";
 import StudyContent from "../components/StudyContent";
-import { constitutionTopics } from "../data/constitutionTopics";
 import "../styles/study-content.css";
 
 // Data structure for subject-specific content
@@ -159,12 +158,6 @@ export default function Home({ accountMenu, onStart, onIdioms, onSynonymsAntonym
   const topicSectionRef = useRef(null);
   const contentPanelRef = useRef(null);
 
-  useEffect(() => {
-    if (selectedTopic.startsWith("constitution:")) {
-      contentPanelRef.current?.scrollTo({ top: 0, behavior: "smooth" });
-    }
-  }, [selectedTopic]);
-
   const handleSubjectSelect = (subject) => {
     setSelectedSubject(subject);
     setSelectedTopic(""); // Reset topic when changing subject
@@ -302,11 +295,8 @@ export default function Home({ accountMenu, onStart, onIdioms, onSynonymsAntonym
       
       {/* MAIN CONTENT */}
       <div ref={contentPanelRef} style={content}>
-        {selectedSubject === "gs" && selectedTopic.startsWith("constitution:") ? (
-          <StudyContent
-            topicId={selectedTopic.split(":")[1]}
-            onBack={() => setSelectedTopic("Constitution of India")}
-          />
+        {selectedSubject === "gs" && selectedTopic === "Constitution of India" ? (
+          <StudyContent onBack={() => setSelectedTopic("")} />
         ) : showPYQ ? (
           <PYQDisplay 
             subject={selectedSubject}
@@ -445,18 +435,6 @@ export default function Home({ accountMenu, onStart, onIdioms, onSynonymsAntonym
                     }}>
                       {subject.status === "available" ? "Available" : "Coming Soon"}
                     </span>
-                  </div>
-                ))
-              ) : selectedSubject === "gs" && selectedTopic === "Constitution of India" ? (
-                constitutionTopics.map((topic) => (
-                  <div
-                    key={topic.id}
-                    style={{ ...card, borderColor: "#795548" }}
-                    onClick={() => setSelectedTopic(`constitution:${topic.id}`)}
-                  >
-                    <h3>{topic.title}</h3>
-                    <p>Quick revision and detailed study notes</p>
-                    <span style={{ ...activeTag, backgroundColor: "#795548" }}>Available</span>
                   </div>
                 ))
               ) : selectedTopic ? (

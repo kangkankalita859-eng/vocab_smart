@@ -1,0 +1,12 @@
+{
+  "title": "Panchayati Raj, Municipalities, and Elections",
+  "blocks": [
+    { "type": "heading", "text": "Panchayati Raj" },
+    { "type": "list", "items": ["The 73rd Constitutional Amendment added Part IX on Panchayats.", "The Eleventh Schedule lists 29 subjects that may be considered for devolution to Panchayats.", "The Constitution provides for Gram Sabhas, regular elections, reservations, and State Finance Commissions, subject to its provisions."] },
+    { "type": "heading", "text": "Municipal government" },
+    { "type": "list", "items": ["The 74th Constitutional Amendment added Part IXA on Municipalities.", "The Twelfth Schedule lists 18 functions that may be entrusted to Municipalities.", "The Constitution provides for Nagar Panchayats, Municipal Councils, and Municipal Corporations for different types of urban areas."] },
+    { "type": "heading", "text": "Election process" },
+    { "type": "table", "columns": ["Institution", "Constitutional reference", "Role"], "rows": [["Election Commission of India", "Article 324", "Conducts elections to Parliament, State Legislatures, and the offices of President and Vice President."], ["State Election Commission", "Articles 243K and 243ZA", "Conducts Panchayat and Municipal elections in the State."], ["Delimitation", "Relevant laws and constitutional provisions", "Defines constituency boundaries for elections."]] },
+    { "type": "callout", "title": "Revision distinction", "text": "The Election Commission of India and State Election Commissions have different election responsibilities. Panchayat and Municipal elections are overseen by the State Election Commission." }
+  ]
+}

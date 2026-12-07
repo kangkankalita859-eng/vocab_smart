@@ -1,0 +1,11 @@
+{
+  "title": "Parliamentary Proceedings",
+  "blocks": [
+    { "type": "paragraph", "text": "Parliamentary proceedings provide the framework for making laws, discussing public issues, approving public expenditure, and holding the Union executive accountable." },
+    { "type": "heading", "text": "Important procedures and articles" },
+    { "type": "table", "columns": ["Provision", "What to remember"], "rows": [["Article 85", "The President summons each House; six months must not intervene between the last sitting of one session and the first sitting of the next."], ["Article 100", "Questions are generally decided by a majority of members present and voting, subject to the Constitution."], ["Articles 107-111", "Set out the general legislative process for Bills and the President's role in assent."], ["Articles 108-109", "Provide for a joint sitting in specified cases and special procedures for Money Bills."], ["Article 110", "Defines a Money Bill; the Speaker certifies whether a Bill is a Money Bill."], ["Article 112", "Provides for the Annual Financial Statement, commonly called the Union Budget."]] },
+    { "type": "heading", "text": "How Parliament holds government accountable" },
+    { "type": "list", "items": ["Members ask questions and seek information from ministers.", "Debates and motions allow members to raise matters and scrutinize policy.", "The Council of Ministers is collectively responsible to the Lok Sabha.", "Parliament authorizes taxation and government expenditure through constitutional procedures."] },
+    { "type": "callout", "title": "Study tip", "text": "Distinguish an ordinary Bill from a Money Bill, and remember that a joint sitting is not available for every kind of Bill." }
+  ]
+}

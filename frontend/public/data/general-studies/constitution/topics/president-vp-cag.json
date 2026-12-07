@@ -1,0 +1,12 @@
+{
+  "title": "President, Vice President, and CAG",
+  "blocks": [
+    { "type": "heading", "text": "President of India" },
+    { "type": "list", "items": ["Article 52 provides for the office of the President; the President is the constitutional head of the Union.", "The President is elected indirectly by an electoral college under Articles 54-55.", "The President normally acts on the aid and advice of the Council of Ministers, subject to the Constitution."] },
+    { "type": "heading", "text": "Vice President of India" },
+    { "type": "list", "items": ["Article 63 provides for the Vice President.", "The Vice President is ex officio Chairperson of the Rajya Sabha under Article 64.", "The Vice President is elected by members of both Houses of Parliament under Article 66."] },
+    { "type": "heading", "text": "Comptroller and Auditor General" },
+    { "type": "list", "items": ["Article 148 provides for the Comptroller and Auditor General of India (CAG).", "The CAG is appointed by the President and may be removed in the same manner and on the same grounds as a Supreme Court judge.", "The CAG audits Union and State government accounts as provided by law and submits reports to the relevant legislatures through the constitutional process."] },
+    { "type": "table", "columns": ["Office", "Key articles", "Remember"], "rows": [["President", "52, 54-55, 74", "Constitutional head of the Union; elected indirectly."], ["Vice President", "63-66", "Chairperson of the Rajya Sabha; elected by both Houses of Parliament."], ["CAG", "148-151", "Independent auditor of public finances."]] }
+  ]
+}

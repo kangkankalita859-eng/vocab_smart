@@ -4,6 +4,8 @@
     { "type": "paragraph", "text": "India has an integrated judicial system headed by the Supreme Court, followed by High Courts and subordinate courts. Courts resolve disputes and help uphold the Constitution and the rule of law." },
     { "type": "heading", "text": "Functions to remember" },
     { "type": "list", "items": ["Interpret the Constitution and laws.", "Decide disputes between individuals, governments, and institutions.", "Protect Fundamental Rights through constitutional remedies.", "Review the constitutionality of laws and executive actions."] },
+    { "type": "heading", "text": "Important constitutional bodies" },
+    { "type": "table", "columns": ["Body", "Constitutional reference", "Core role"], "rows": [["Election Commission of India", "Article 324", "Superintendence, direction, and control of elections to Parliament, State Legislatures, and the offices of President and Vice President."], ["Union Public Service Commission", "Articles 315–323", "Conducts examinations and advises on specified public-service matters."], ["Finance Commission", "Article 280", "Recommends the distribution of certain tax revenues and grants between the Union and States."], ["Comptroller and Auditor General of India", "Articles 148–151", "Audits government receipts and expenditure and reports as provided by the Constitution."]] },
     { "type": "callout", "title": "Key idea", "text": "Judicial independence helps courts decide cases impartially and check whether public authorities act within constitutional limits." }
   ]
 }

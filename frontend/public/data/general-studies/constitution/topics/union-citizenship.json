@@ -1,0 +1,11 @@
+{
+  "title": "Union and Citizenship",
+  "blocks": [
+    { "type": "paragraph", "text": "Part I of the Constitution (Articles 1-4) describes India and its territory. Part II (Articles 5-11) addresses citizenship at the commencement of the Constitution and Parliament's power to regulate citizenship by law." },
+    { "type": "heading", "text": "The Union and its territory" },
+    { "type": "list", "items": ["Article 1 describes India, that is Bharat, as a Union of States.", "Parliament may admit or establish new States under Article 2.", "Parliament may form new States or alter the areas, boundaries, or names of existing States under Article 3, subject to the constitutional procedure."] },
+    { "type": "heading", "text": "Citizenship: key provisions" },
+    { "type": "table", "columns": ["Articles", "Focus"], "rows": [["5-8", "Citizenship provisions at the commencement of the Constitution."], ["9", "A person voluntarily acquiring citizenship of a foreign State is not a citizen under these provisions."], ["10", "Continuance of citizenship, subject to laws made by Parliament."], ["11", "Parliament's power to make laws on acquisition and termination of citizenship and related matters."]] },
+    { "type": "callout", "title": "Revision distinction", "text": "The Constitution contains citizenship provisions, while detailed rules on acquiring and losing citizenship are provided by parliamentary law, principally the Citizenship Act, 1955, as amended." }
+  ]
+}
