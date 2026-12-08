@@ -1,5 +1,11 @@
 {
   "title": "Making of Indian Constitution",
+  "pages": [
+    { "src": "/data/general-studies/constitution/pages/making/1st.png", "alt": "Making of Indian Constitution - page 1" },
+    { "src": "/data/general-studies/constitution/pages/making/2nd.png", "alt": "Making of Indian Constitution - page 2" },
+    { "src": "/data/general-studies/constitution/pages/making/3rd.png", "alt": "Making of Indian Constitution - page 3" },
+    { "src": "/data/general-studies/constitution/pages/making/4th.png", "alt": "Making of Indian Constitution - page 4" }
+  ],
   "sections": [
     {
       "id": "swaraj-1922",

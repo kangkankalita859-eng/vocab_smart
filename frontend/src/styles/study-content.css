@@ -243,6 +243,38 @@
   background: #fff;
 }
 
+.study-topic-pages {
+  display: grid;
+  gap: 16px;
+  width: 100%;
+  margin: 10px 0 14px;
+}
+
+.study-topic-page {
+  width: 100%;
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid #dbe3ee;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.08);
+}
+
+.study-topic-page img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.study-topic-page figcaption {
+  padding: 7px 10px;
+  border-top: 1px solid #e2e8f0;
+  color: #64748b;
+  font-size: 12px;
+  text-align: center;
+}
+
 .study-topic-accordion-trigger {
   display: flex;
   width: 100%;
