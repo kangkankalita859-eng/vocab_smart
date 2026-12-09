@@ -215,7 +215,6 @@ function ReferenceNoteGroup({ topic }) {
                 alt={page.alt || `${topic.title} - page ${index + 1}`}
                 loading={index === 0 ? "eager" : "lazy"}
               />
-              <figcaption>Page {index + 1} of {document.pages.length}</figcaption>
             </figure>
           ))}
         </div>
