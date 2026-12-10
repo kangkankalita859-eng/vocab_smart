@@ -219,7 +219,9 @@ function ReferenceNoteGroup({ topic }) {
           ))}
         </div>
       )}
-      <p className="study-reference-group-intro">Select a red-box topic to open its detailed notes.</p>
+      {document?.sections?.length > 0 && (
+        <p className="study-reference-group-intro">Select a red-box topic to open its detailed notes.</p>
+      )}
       {isLoading && <p>Loading notes…</p>}
       {loadError && (
         <div className="study-content-warning" role="alert">
