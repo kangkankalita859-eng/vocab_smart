@@ -126,7 +126,20 @@ function TopicAccordion({ topic }) {
           {documents && documents.map((document, documentIndex) => (
             <div className="study-content-body" key={`${topic.id}-${documentIndex}`}>
               {documents.length > 1 && <h3 className="study-content-heading">{document.title}</h3>}
-              {document.blocks.map((block, index) => (
+              {document.pages?.length > 0 && (
+                <div className="study-topic-pages" aria-label={`${topic.title} pages`}>
+                  {document.pages.map((page, index) => (
+                    <figure className="study-topic-page" key={page.src}>
+                      <img
+                        src={page.src}
+                        alt={page.alt || `${topic.title} - page ${index + 1}`}
+                        loading={index === 0 ? "eager" : "lazy"}
+                      />
+                    </figure>
+                  ))}
+                </div>
+              )}
+              {(document.blocks || []).map((block, index) => (
                 <ContentBlock key={`${document.title}-${block.type}-${index}`} block={block} />
               ))}
             </div>

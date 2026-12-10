@@ -1,7 +1,7 @@
 export const constitutionTopics = [
-  { id: "making", title: "Making of Indian Constitution", contentIds: ["making"], layout: "reference-boxes" },
+  { id: "making", title: "Making of Indian Constitution", contentIds: ["making"] },
   { id: "features", title: "Features of Indian Constitution", contentIds: ["features"] },
-  { id: "preamble", title: "Preamble", contentIds: ["preamble"], layout: "reference-boxes" },
+  { id: "preamble", title: "Preamble", contentIds: ["preamble"] },
   { id: "union-citizenship", title: "Union & Citizenship", contentIds: ["union-citizenship"] },
   { id: "fundamental-duties", title: "Fundamental Duties", contentIds: ["fundamental-duties"] },
   { id: "fundamental-rights", title: "Writs and Fundamental Rights", contentIds: ["fundamental-rights"] },
