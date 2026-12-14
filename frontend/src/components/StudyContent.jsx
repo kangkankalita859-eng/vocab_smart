@@ -72,7 +72,7 @@ function TopicAccordion({ topic }) {
       })
       .catch((error) => {
         if (isActive && error.name !== "AbortError") {
-          setLoadError("Could not load these notes. Please try again.");
+          setLoadError("Could not load these pages. Please try again.");
         }
       })
       .finally(() => {
@@ -97,7 +97,7 @@ function TopicAccordion({ topic }) {
         >
           <span>{topic.title}</span>
           <span className="study-topic-accordion-action" aria-hidden="true">
-            {isExpanded ? "Hide detailed notes −" : "View detailed notes +"}
+            {isExpanded ? "Hide pages −" : "View pages +"}
           </span>
         </button>
       </h2>
@@ -107,7 +107,7 @@ function TopicAccordion({ topic }) {
         hidden={!isExpanded}
       >
         {isExpanded && <>
-          {isLoading && <p>Loading notes…</p>}
+          {isLoading && <p>Loading pages…</p>}
           {loadError && (
             <div className="study-content-warning" role="alert">
               <p>{loadError}</p>
@@ -139,9 +139,6 @@ function TopicAccordion({ topic }) {
                   ))}
                 </div>
               )}
-              {(document.blocks || []).map((block, index) => (
-                <ContentBlock key={`${document.title}-${block.type}-${index}`} block={block} />
-              ))}
             </div>
           ))}
         </>}
@@ -268,7 +265,7 @@ export default function StudyContent({ onBack }) {
       <button className="study-back-button" onClick={onBack}>← General Studies subjects</button>
       <p className="study-breadcrumb">General Studies <span>›</span> Constitution of India</p>
       <h1>Constitution of India</h1>
-      <p className="study-topic-intro">Open a topic to view its notes.</p>
+      <p className="study-topic-intro">Open a topic to view its scanned pages.</p>
       <div className="study-topic-list">
         {constitutionTopics.map((topic) => topic.layout === "reference-boxes"
           ? <ReferenceNoteGroup key={topic.id} topic={topic} />
