@@ -1,10 +1,5 @@
 {
   "title": "Union and Citizenship",
-  "pages": [
-    { "src": "/data/general-studies/constitution/pages/union-citizenship/1.png", "alt": "Union and Citizenship - page 1" },
-    { "src": "/data/general-studies/constitution/pages/union-citizenship/2.png", "alt": "Union and Citizenship - page 2" },
-    { "src": "/data/general-studies/constitution/pages/union-citizenship/3.png", "alt": "Union and Citizenship - page 3" }
-  ],
   "blocks": [
     { "type": "paragraph", "text": "Part I of the Constitution (Articles 1-4) describes India and its territory. Part II (Articles 5-11) addresses citizenship at the commencement of the Constitution and Parliament's power to regulate citizenship by law." },
     { "type": "heading", "text": "The Union and its territory" },

@@ -1,19 +1,70 @@
 export const constitutionTopics = [
-  { id: "making", title: "Making of Indian Constitution", contentIds: ["making"] },
-  { id: "features", title: "Features of Indian Constitution", contentIds: ["features"] },
-  { id: "preamble", title: "Preamble", contentIds: ["preamble"] },
-  { id: "union-citizenship", title: "Union & Citizenship", contentIds: ["union-citizenship"] },
-  { id: "fundamental-duties", title: "Fundamental Duties", contentIds: ["fundamental-duties"] },
-  { id: "fundamental-rights", title: "Writs and Fundamental Rights", contentIds: ["fundamental-rights"] },
-  { id: "directive-principles", title: "Directive Principles of State Policy", contentIds: ["directive-principles"] },
-  { id: "union-legislature", title: "Union Legislature", contentIds: ["union-government"] },
-  { id: "parliamentary-proceedings", title: "Parliamentary Proceedings", contentIds: ["parliamentary-proceedings"] },
-  { id: "state-legislature", title: "State Legislature & Governor", contentIds: ["state-government"] },
-  { id: "president-vp-cag", title: "President, Vice President, Comptroller and Auditor General (CAG)", contentIds: ["president-vp-cag"] },
-  { id: "amendments-emergency", title: "Important Amendments/Articles & Emergency Provisions", contentIds: ["amendment", "emergency"] },
-  { id: "judiciary-bodies", title: "Supreme Court & High Court, All Important Governmental Bodies", contentIds: ["judiciary"] },
-  { id: "panchayat-elections", title: "Panchayati Raj & Municipal Corporations, Election Process", contentIds: ["panchayat-elections"] },
-  { id: "judgements-amendment-process", title: "Important Judgements & Constitution Amendment Process", contentIds: ["judgements-amendment-process"] },
+  {
+    id: "making",
+    title: "Making of Indian Constitution",
+    pages: [
+      { src: "/data/general-studies/constitution/pages/making/1st.png", alt: "Making of Indian Constitution - page 1" },
+      { src: "/data/general-studies/constitution/pages/making/2nd.png", alt: "Making of Indian Constitution - page 2" },
+      { src: "/data/general-studies/constitution/pages/making/3rd.png", alt: "Making of Indian Constitution - page 3" },
+      { src: "/data/general-studies/constitution/pages/making/4th.png", alt: "Making of Indian Constitution - page 4" },
+    ],
+  },
+  { id: "features", title: "Features of Indian Constitution", pages: [] },
+  {
+    id: "preamble",
+    title: "Preamble",
+    pages: [
+      { src: "/data/general-studies/constitution/pages/pramble/1.png", alt: "Preamble - page 1" },
+      { src: "/data/general-studies/constitution/pages/pramble/2.png", alt: "Preamble - page 2" },
+      { src: "/data/general-studies/constitution/pages/pramble/3.png", alt: "Preamble - page 3" },
+    ],
+  },
+  {
+    id: "union-citizenship",
+    title: "Union & Citizenship",
+    pages: [
+      { src: "/data/general-studies/constitution/pages/union-citizenship/1.png", alt: "Union and Citizenship - page 1" },
+      { src: "/data/general-studies/constitution/pages/union-citizenship/2.png", alt: "Union and Citizenship - page 2" },
+      { src: "/data/general-studies/constitution/pages/union-citizenship/3.png", alt: "Union and Citizenship - page 3" },
+    ],
+  },
+  {
+    id: "fundamental-duties",
+    title: "Fundamental Duties",
+    pages: [
+      { src: "/data/general-studies/constitution/pages/fundamental-duties/1.png", alt: "Fundamental Duties - page 1" },
+    ],
+  },
+  { id: "fundamental-rights", title: "Writs and Fundamental Rights", pages: [] },
+  { id: "directive-principles", title: "Directive Principles of State Policy", pages: [] },
+  { id: "union-legislature", title: "Union Legislature", pages: [] },
+  { id: "parliamentary-proceedings", title: "Parliamentary Proceedings", pages: [] },
+  { id: "state-legislature", title: "State Legislature & Governor", pages: [] },
+  {
+    id: "president-vp-cag",
+    title: "President, Vice President, Comptroller and Auditor General (CAG)",
+    pages: [],
+  },
+  {
+    id: "amendments-emergency",
+    title: "Important Amendments/Articles & Emergency Provisions",
+    pages: [],
+  },
+  {
+    id: "judiciary-bodies",
+    title: "Supreme Court & High Court, All Important Governmental Bodies",
+    pages: [],
+  },
+  {
+    id: "panchayat-elections",
+    title: "Panchayati Raj & Municipal Corporations, Election Process",
+    pages: [],
+  },
+  {
+    id: "judgements-amendment-process",
+    title: "Important Judgements & Constitution Amendment Process",
+    pages: [],
+  },
 ];
 
 export const constitutionDiagrams = {
