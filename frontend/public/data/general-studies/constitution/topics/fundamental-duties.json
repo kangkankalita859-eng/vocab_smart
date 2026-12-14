@@ -1,5 +1,8 @@
 {
   "title": "Fundamental Duties",
+  "pages": [
+    { "src": "/data/general-studies/constitution/pages/fundamental-duties/1.png", "alt": "Fundamental Duties - page 1" }
+  ],
   "blocks": [
     { "type": "paragraph", "text": "Fundamental Duties describe civic responsibilities of citizens. They appear in Part IVA of the Constitution and encourage respect for constitutional values and responsible participation in public life." },
     { "type": "heading", "text": "Examples of duties" },
