@@ -35,9 +35,26 @@ export const constitutionTopics = [
       { src: "/data/general-studies/constitution/pages/fundamental-duties/1.png", alt: "Fundamental Duties - page 1" },
     ],
   },
-  { id: "fundamental-rights", title: "Writs and Fundamental Rights", pages: [] },
-  { id: "directive-principles", title: "Directive Principles of State Policy", pages: [] },
-  { id: "union-legislature", title: "Union Legislature", pages: [] },
+  {
+    id: "fundamental-rights",
+    title: "Writs and Fundamental Rights",
+    pages: [
+      { src: "/data/general-studies/constitution/pages/fundamental-rights/1.png", alt: "Fundamental Rights - page 1" },
+      { src: "/data/general-studies/constitution/pages/fundamental-rights/2.png", alt: "Fundamental Rights - page 2" },
+    ],
+  },
+  { id: "directive-principles",
+    title: "Directive Principles of State Policy",
+    pages: [
+
+     ] 
+    },
+  { id: "union-legislature", 
+    title: "Union Legislature", 
+    pages: [
+
+    ] 
+  },
   { id: "parliamentary-proceedings", title: "Parliamentary Proceedings", pages: [] },
   { id: "state-legislature", title: "State Legislature & Governor", pages: [] },
   {

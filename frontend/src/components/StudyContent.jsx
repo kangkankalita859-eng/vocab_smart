@@ -1,8 +1,47 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { constitutionTopics } from "../data/constitutionTopics";
 
 function TopicAccordion({ topic }) {
   const [isExpanded, setIsExpanded] = useState(false);
+  const [pages, setPages] = useState(null);
+  const [isLoadingPages, setIsLoadingPages] = useState(false);
+
+  useEffect(() => {
+    if (!isExpanded || pages !== null) return undefined;
+
+    let isActive = true;
+    const numberedPages = [];
+    let pageNumber = 1;
+    setIsLoadingPages(true);
+
+    const loadNextPage = () => {
+      const src = `/data/general-studies/constitution/pages/${topic.id}/${pageNumber}.png`;
+      const image = new Image();
+
+      image.onload = () => {
+        if (!isActive) return;
+        numberedPages.push({
+          src,
+          alt: `${topic.title} - page ${pageNumber}`,
+        });
+        pageNumber += 1;
+        loadNextPage();
+      };
+
+      image.onerror = () => {
+        if (!isActive) return;
+        setPages(numberedPages.length > 0 ? numberedPages : topic.pages);
+        setIsLoadingPages(false);
+      };
+
+      image.src = src;
+    };
+
+    loadNextPage();
+    return () => {
+      isActive = false;
+    };
+  }, [isExpanded, pages, topic.id, topic.pages, topic.title]);
 
   return (
     <article className="study-topic-accordion">
@@ -25,9 +64,10 @@ function TopicAccordion({ topic }) {
         id={`${topic.id}-pages`}
         hidden={!isExpanded}
       >
-        {isExpanded && topic.pages.length > 0 && (
+        {isExpanded && isLoadingPages && <p>Loading pages…</p>}
+        {isExpanded && pages?.length > 0 && (
           <div className="study-topic-pages" aria-label={`${topic.title} pages`}>
-            {topic.pages.map((page, index) => (
+            {pages.map((page, index) => (
               <figure className="study-topic-page" key={page.src}>
                 <img
                   src={page.src}
@@ -37,6 +77,9 @@ function TopicAccordion({ topic }) {
               </figure>
             ))}
           </div>
+        )}
+        {isExpanded && !isLoadingPages && pages?.length === 0 && (
+          <p>No pages found yet. Add numbered PNGs to this topic’s pages folder.</p>
         )}
       </div>
     </article>
