@@ -1,6 +1,6 @@
 export const constitutionTopics = [
   {
-    id: "making",
+    id: "1making",
     title: "Making of Indian Constitution",
     pages: [
       { src: "/data/general-studies/constitution/pages/making/1st.png", alt: "Making of Indian Constitution - page 1" },
@@ -9,9 +9,9 @@ export const constitutionTopics = [
       { src: "/data/general-studies/constitution/pages/making/4th.png", alt: "Making of Indian Constitution - page 4" },
     ],
   },
-  { id: "features", title: "Features of Indian Constitution", pages: [] },
+  { id: "2features", title: "Features of Indian Constitution", pages: [] },
   {
-    id: "preamble",
+    id: "3preamble",
     title: "Preamble",
     pages: [
       { src: "/data/general-studies/constitution/pages/pramble/1.png", alt: "Preamble - page 1" },
@@ -20,7 +20,7 @@ export const constitutionTopics = [
     ],
   },
   {
-    id: "union-citizenship",
+    id: "4union-citizenship",
     title: "Union & Citizenship",
     pages: [
       { src: "/data/general-studies/constitution/pages/union-citizenship/1.png", alt: "Union and Citizenship - page 1" },
@@ -29,56 +29,56 @@ export const constitutionTopics = [
     ],
   },
   {
-    id: "fundamental-duties",
+    id: "5fundamental-duties",
     title: "Fundamental Duties",
     pages: [
       { src: "/data/general-studies/constitution/pages/fundamental-duties/1.png", alt: "Fundamental Duties - page 1" },
     ],
   },
   {
-    id: "fundamental-rights",
+    id: "6fundamental-rights",
     title: "Writs and Fundamental Rights",
     pages: [
       { src: "/data/general-studies/constitution/pages/fundamental-rights/1.png", alt: "Fundamental Rights - page 1" },
       { src: "/data/general-studies/constitution/pages/fundamental-rights/2.png", alt: "Fundamental Rights - page 2" },
     ],
   },
-  { id: "directive-principles",
+  { id: "7directive-principles",
     title: "Directive Principles of State Policy",
     pages: [
 
      ] 
     },
-  { id: "union-legislature", 
+  { id: "8union-legislature", 
     title: "Union Legislature", 
     pages: [
 
     ] 
   },
-  { id: "parliamentary-proceedings", title: "Parliamentary Proceedings", pages: [] },
+  { id: "9parliamentary-proceedings", title: "Parliamentary Proceedings", pages: [] },
   { id: "state-legislature", title: "State Legislature & Governor", pages: [] },
   {
-    id: "president-vp-cag",
+    id: "10president-vp-cag",
     title: "President, Vice President, Comptroller and Auditor General (CAG)",
     pages: [],
   },
   {
-    id: "amendments-emergency",
+    id: "11amendments-emergency",
     title: "Important Amendments/Articles & Emergency Provisions",
     pages: [],
   },
   {
-    id: "judiciary-bodies",
+    id: "12judiciary-bodies",
     title: "Supreme Court & High Court, All Important Governmental Bodies",
     pages: [],
   },
   {
-    id: "panchayat-elections",
+    id: "13panchayat-elections",
     title: "Panchayati Raj & Municipal Corporations, Election Process",
     pages: [],
   },
   {
-    id: "judgements-amendment-process",
+    id: "14judgements-amendment-process",
     title: "Important Judgements & Constitution Amendment Process",
     pages: [],
   },
